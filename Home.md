@@ -7,3 +7,8 @@
 
 # Tools
 * [古诗文网爬虫](https://github.com/PChief/GushiwenSpider)
+* [Jieba 分词](https://github.com/fxsjy/jieba)
+
+
+# Related Papers
+* [Universal Sentence Encoder](https://arxiv.org/pdf/1803.11175.pdf)
